@@ -4,7 +4,8 @@ from datetime import datetime, timedelta
 from typing import Optional
 
 # Configuration
-SECRET_KEY = 'your-secret-key-change-this-in-production-use-env-variable'
+import os
+SECRET_KEY = os.environ["SECRET_KEY"]
 ALGORITHM = 'HS256'
 ACCESS_TOKEN_EXPIRE_HOURS = 1  # Changed
 
