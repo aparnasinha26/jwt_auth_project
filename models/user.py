@@ -46,3 +46,6 @@ class UserResponse(BaseModel):
     """Model for user information response"""
     username: str
     created_at: str
+
+class TokenVerify(BaseModel):
+    token: str
